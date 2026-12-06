@@ -8,7 +8,9 @@
 # Sedn the request
 # handles reposne and errors
 
-#
+#LLM mode
+#Example
+
 import requests
 import os
 from dotenv import load_dotenv, find_dotenv
@@ -70,6 +72,7 @@ chat_completion = client.chat.completions.create(
 print(chat_completion.choices[0].message.content)
 
 
+#LLm model example
 
 import os
 from dotenv import load_dotenv, find_dotenv
